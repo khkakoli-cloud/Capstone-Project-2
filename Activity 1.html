@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <!--Slide show-->
+        <section>
+            <img class="mySlides" src="download (1).jfif" height="500px">
+            <img class="mySlides" src="download (2).jfif" height="500px">
+            <img class="mySlides" src="download.jfif" height="500px">
+        </section>
+        <script>
+            //Automatic slideshow - change image every 3 seconds
+            var myIndex = 0;
+            carousel()
+            function carousel(){
+                var i;
+                var x = document.getElementsByClassName("mySlides");
+                for (i = 0; i < x.length; i++){
+                   x[i].style.display  = "none";
+                }
+                myIndex++;
+                if(myIndex > x.length) {myIndex = 1}
+                x[myIndex-1].style.display = "block";
+                setTimeout(carousel,3000);
+            }
+        </script>
+    </body>
+</html>
